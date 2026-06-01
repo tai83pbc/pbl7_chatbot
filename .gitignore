@@ -1,0 +1,104 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.venv
+env/
+venv/
+.env.local
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Large FAISS index files
+*.faiss
+*.pkl
+
+# Large data files
+*.json
+*.jsonl
+*.csv
+*.csv.gz
+
+# Frontend build
+frontend/dist/
+frontend/node_modules/
+frontend/.vite/
+frontend/package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*_copy.py
+*_copy.cpython*.pyc
+
+# Data directories with large files
+vector_db/
+data/knowledge_base/
+"Knowlegde Base/faiss_index_en/"
+"Knowlegde Base/HealthCareMagicQA/"
+"Knowlegde Base/MedQuAD/"
+"Knowlegde Base/Textbook/"
+"Knowlegde Base/ground_truth.json"
+"Knowlegde Base/medical_chunks.json"
+"Knowlegde Base/medical_kb_full.json"
+"Knowlegde Base/unified_medical_corpus.csv"
+"Knowlegde Base/medrag_textbooks_chunks.csv"
+"Knowlegde Base/medrag_textbooks_chunks.json"
+"Knowlegde Base/medrag_textbooks_combined.csv"
+
+# Processed data
+"extract keyword/data chunk/"
+"extract keyword/all_sources_processed.json"
+"extract keyword/medical_*.json"
+"extract keyword/qa_processed*.json"
+"extract keyword/textbook_processed*.json"
+"extract keyword/medrag_textbooks_processed.json"
+
+# FAISS indexes in extract keyword
+"extract keyword/final/vector_db/"
+"extract keyword/VISUALIZATION.ipynb"
+"extract keyword/dataset_overview.png"
+"extract keyword/chunk.ipynb"
+"extract keyword/embedding.ipynb"
+"extract keyword/embedding_ver3.ipynb"
+"extract keyword/extract.ipynb"
+"extract keyword/extract_ver3.ipynb"
+"extract keyword/merge data.ipynb"
+"extract keyword/merge data_ver3.ipynb"
+"extract keyword/retireve*.ipynb"
+"extract keyword/final/"
+
+# Processing notebooks (optional - uncomment if not needed)
+# "Processing Data/"
+
+# Crawler
+Mayo-Clinic-Crawler/
+
+# Report files
+"BAO_CAO_"/
+"report.md"
+COMPLETION_SUMMARY.md
